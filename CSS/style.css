@@ -1,0 +1,53 @@
+header{
+background-color:rgb(162, 247, 34);
+color: rgb(162, 245, 37);
+}
+
+main{
+background-color:rgba(0, 0, 0, 0.884);
+color:rgba(128, 128, 128, 0.884);
+}
+
+footer{
+background-color: rgb(247, 26, 70);
+color: rgb(221, 38, 74);
+}
+
+h1{
+font-optical-sizing: ; 
+
+font-weight: 1;
+
+
+}
+
+nav{
+background-color: rgb(15, 231, 231);
+border-style: solid;
+border-color: rgba(0, 0, 0, 0.959);
+padding:0;
+margin:0;
+}
+
+nav ul{
+list-style: none;
+margin:0;
+padding:0;
+overflow:hidden;
+}
+
+nav ul li{
+float:left;
+}
+
+nav ul li a{
+display:block;
+color: rgba(245, 245, 220, 0.904);
+text-align: center;
+padding: 14px 16px;
+text-decoration: none;
+}
+
+nav ul li a:hover{
+    background-color: rgb(12, 12, 231);
+}
